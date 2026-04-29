@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Speed Increaser",
   "version": "1.1.0",
-  "description": "Take full control of video playback with precision speed adjustments, quick-access presets, and intuitive keyboard shortcuts. Featuring a minimalist UI and real-time on-screen feedback.",
+  "description": "Take full control of video playback with precision speed adjustments. Featuring a UI and real-time on-screen feedback.",
   "permissions": [
     "storage"
   ],
